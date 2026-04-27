@@ -11,3 +11,4 @@ if __name__ == '__main__':
 @app.route('/log ')
 def login():
     return "Login Page"
+Flask-Login==0.6.2
