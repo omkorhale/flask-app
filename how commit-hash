@@ -1,0 +1,9 @@
+* [33m9973ea3[m[33m ([m[1;36mHEAD -> [m[1;32mmain[m[33m)[m Set custom port on main
+[31m|[m * [33mabe6d04[m[33m ([m[1;32mbugfix/config[m[33m)[m Set debug=False for production
+[31m|[m[31m/[m  
+* [33m5ee62e2[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/feature/login[m[33m, [m[1;32mfeature/login[m[33m)[m Add login route and template
+* [33m429d9c3[m Add Flask-Login dependency
+* [33ma6b48e1[m Add login route and template
+* [33m595b88c[m Add login route and template
+* [33mb8c1b20[m Add login route
+* [33m4b41e61[m Initial commit: Flask app setup
